@@ -1,0 +1,1 @@
+{"version":2,"defects":{"CalculatorTest::testAdd":7,"CalculatorTest::testSubtract":7,"CalculatorTest::testMultiply":7,"CalculatorTest::testSqrt":7},"times":{"CalculatorTest::testAdd":0.002,"CalculatorTest::testSubtract":0.002,"CalculatorTest::testMultiply":0.002,"CalculatorTest::testDivide":0.002,"CalculatorTest::testSqrt":0.001,"CalculatorTest::testAbs":0.001}}

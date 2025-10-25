@@ -1,0 +1,1 @@
+{"version":2,"defects":{"RegisterTest::testRegisterSuccess":8,"RegisterTest::testRegisterDuplicateEmail":8,"SearchTest::testSearchFound":8,"SearchTest::testSearchNotFound":8},"times":{"RegisterTest::testRegisterSuccess":0.252,"RegisterTest::testRegisterDuplicateEmail":0.482,"SearchTest::testSearchFound":0.001,"SearchTest::testSearchNotFound":0}}

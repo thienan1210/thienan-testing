@@ -1,0 +1,17 @@
+{
+    "name": "thienan/bai4",
+    "autoload": {
+        "psr-4": {
+            "Thienan\\Bai4\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "thienan1210",
+            "email": "thienan8963502@gmail.com"
+        }
+    ],
+    "require": {
+        "php-webdriver/webdriver": "^1.15"
+    }
+}

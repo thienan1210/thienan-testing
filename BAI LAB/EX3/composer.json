@@ -1,0 +1,17 @@
+{
+    "name": "thienan/ex3",
+    "autoload": {
+        "psr-4": {
+            "Thienan\\Ex3\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "thienan1210",
+            "email": "thienan8963502@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    }
+}
